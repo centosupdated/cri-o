@@ -7,7 +7,7 @@
 %global git_tree_state  clean
 %global criocli_path    ""
 
-Version:        1.31.3
+Version:        1.31.6
 
 %if 0%{?rhel} && 0%{?rhel} <= 9
 %define gobuild(o:) %{expand:
@@ -221,6 +221,9 @@ sed -i -e 's/,metacopy=on//g' /etc/containers/storage.conf
 %endif
 
 %changelog
+* Tue Mar 11 2025 Dennis Gilmore <denis@ausil.us> - 0:1.13.6-1
+- update to 1.31.6
+
 * Fri Dec 06 2024 Dennis Gilmore <dennis@ausil.us> - 0:1.31.3-1
 - update to v1.31.3
 
