@@ -7,7 +7,7 @@
 %global git_tree_state  clean
 %global criocli_path    ""
 
-Version:        1.33.0
+Version:        1.32.4
 
 %if 0%{?rhel} && 0%{?rhel} <= 10
 %define gobuild(o:) %{expand:
@@ -189,8 +189,8 @@ install -dp %{buildroot}%{_sharedstatedir}/containers
 %{_datadir}/zsh/site-functions/_%{service_name}*
 
 %changelog
-* Fri May 16 2025 Dennis Gilmore <dennis@ausil.us> - 0:1.33.0-1
-- update to v1.33.0
+* Mon May 19 2025 Dennis Gilmore <dennis@ausil.us> - 0:1.32.4-1
+- update to v1.32.4
 
 * Tue Mar 11 2025 Dennis Gilmore <dennis@ausil.us> - 0:1.32.2-2
 - drop RHEL macros for old RHEL/CentOS versions
